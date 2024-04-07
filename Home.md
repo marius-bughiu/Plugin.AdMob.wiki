@@ -1,1 +1,5 @@
-Welcome to the Plugin.AdMob wiki!
+- [Setup](https://github.com/marius-bughiu/Plugin.AdMob/wiki/1.-Setup)
+- [Configuration](https://github.com/marius-bughiu/Plugin.AdMob/wiki/2.-Configuration)
+- [Banner ads](https://github.com/marius-bughiu/Plugin.AdMob/wiki/3.-Banner-ads)
+- [Interstitial ads](https://github.com/marius-bughiu/Plugin.AdMob/wiki/4.-Interstitial-ads)
+- [Samples](https://github.com/marius-bughiu/Plugin.AdMob/wiki/5.-Samples)
