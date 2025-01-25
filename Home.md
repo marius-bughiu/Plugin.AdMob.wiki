@@ -1,5 +1,10 @@
 - [Setup](https://github.com/marius-bughiu/Plugin.AdMob/wiki/1.-Setup)
 - [Configuration](https://github.com/marius-bughiu/Plugin.AdMob/wiki/2.-Configuration)
-- [Banner ads](https://github.com/marius-bughiu/Plugin.AdMob/wiki/3.-Banner-ads)
-- [Interstitial ads](https://github.com/marius-bughiu/Plugin.AdMob/wiki/4.-Interstitial-ads)
-- [Samples](https://github.com/marius-bughiu/Plugin.AdMob/wiki/5.-Samples)
+- [Consent](https://github.com/marius-bughiu/Plugin.AdMob/wiki/3.-Consent)
+- [Banner ads](https://github.com/marius-bughiu/Plugin.AdMob/wiki/4.-Banner-ads)
+- [Interstitial ads](https://github.com/marius-bughiu/Plugin.AdMob/wiki/5.-Interstitial-ads)
+- [Rewarded ads](https://github.com/marius-bughiu/Plugin.AdMob/wiki/6.-Rewarded-ads)
+- [Rewarded interstitial ads](https://github.com/marius-bughiu/Plugin.AdMob/wiki/7.-Rewarded-interstitial-ads)
+- Native ads
+- App open ads
+- [Samples](https://github.com/marius-bughiu/Plugin.AdMob/wiki/10.-Samples)
