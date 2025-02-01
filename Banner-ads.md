@@ -16,7 +16,15 @@ and then place the banner in your page.
 
 ### Supported sizes
 
-TODO
+| AdSize | Width | Height |
+|---|---|---|
+| SmartBanner | Screen width | 32/50/90 |
+| Banner | 320 | 50 |
+| LargeBanner | 320 | 100 |
+| MediumRectangle | 300 | 250 |
+| FullBanner | 468 | 60 |
+| Leaderboard | 728 | 90 |
+| Custom | * | * |
 
 ### Custom size ad
 
