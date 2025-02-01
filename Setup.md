@@ -31,7 +31,15 @@ For more details you can check the official docs: https://developers.google.com/
 ## iOS setup
 
 1. Modify your `Platforms/iOS/Info.plist` by adding your `GADApplicationIdentifier` and `SKAdNetworkItems` as described here: https://developers.google.com/admob/ios/quick-start
-2. Go to your `Platforms/iOS/AppDelegate.cs` and make a call to `Google.MobileAds.MobileAds.SharedInstance.Start(completionHandler: null)`. Your `AppDelegate` should look similar to this:
+
+2. Add `GADIsAdManagerApp` to your `Platforms/iOS/Info.plist`:
+
+```
+<key>GADIsAdManagerApp</key>
+<true/>
+```
+
+3. Go to your `Platforms/iOS/AppDelegate.cs` and make a call to `Google.MobileAds.MobileAds.SharedInstance.Start(completionHandler: null)`. Your `AppDelegate` should look similar to this:
 ```
 [Register("AppDelegate")]
 public class AppDelegate : MauiUIApplicationDelegate
