@@ -12,7 +12,8 @@ and then place the banner in your page.
 <admob:BannerAd AdUnitId="ca-app-pub-xxxxxxxxxxxxxxxx/xxxxxxxxxx" />
 ```
 
-*Note: the `AdUnitId` is optional when using test ads - `AdConfig.UseTestAdUnitIds = true`.*
+> [!NOTE]
+> The `AdUnitId` is optional when using test ads - `AdConfig.UseTestAdUnitIds = true`.*
 
 ### Supported sizes
 
