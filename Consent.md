@@ -28,7 +28,7 @@ builder
 If you opt-out from automatic consent handling, you can make use of the `IAdConsentService` service to manage the user's consent. The service is registered by the plugin and can be either injected or retrieved from the service provider as follows:
 
 ```
-var interstitialAdService = IPlatformApplication.Current.Services.GetService<IAdConsentService>();
+var adConsentService = IPlatformApplication.Current.Services.GetService<IAdConsentService>();
 ```
 
 ### Interface
