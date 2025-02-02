@@ -13,7 +13,7 @@ and then place the banner in your page.
 ```
 
 > [!NOTE]
-> The `AdUnitId` is optional when using test ads - `AdConfig.UseTestAdUnitIds = true`.*
+> The `AdUnitId` is optional when using test ads. You can enable test ads by setting `AdConfig.UseTestAdUnitIds` to `true`.
 
 ### Supported sizes
 
