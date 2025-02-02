@@ -54,3 +54,52 @@ public interface IAdConsentService
     void Reset();
 }
 ```
+
+### Methods
+
+#### LoadAndShowConsentFormIfRequired
+`void LoadAndShowConsentFormIfRequired()`
+
+Updates the consent information and shows the consent form if required.
+
+#### CanRequestAds
+`bool CanRequestAds()`
+
+Returns `true` when all the criteria for requesting ads is met. Doesn't take into account `AdConfig.DisableConsentCheck`.
+
+#### IsPrivacyOptionsRequired
+`bool IsPrivacyOptionsRequired()`
+
+Determines if the privacy options form is required.
+
+#### ShowPrivacyOptionsForm
+`void ShowPrivacyOptionsForm()`
+
+Presents the user with the privacy options form.
+
+#### Reset
+`void Reset()`
+
+Resets the stored consent information. Should only be used during testing.
+
+### Events
+
+#### OnConsentInfoUpdated
+`event EventHandler<IConsentInformation> OnConsentInfoUpdated`
+
+Raised when the consent information has been updated. This does not guarantee that consent has been obtained. `IConsentInformation` event argument will include up to date consent information.
+
+#### OnConsentInfoFailedToUpdate
+`event EventHandler<IConsentError> OnConsentInfoFailedToUpdate`
+
+Raised when we failed to update the consent information. `IConsentError` will contain error details.
+
+#### OnConsentFormDismissed
+`event EventHandler OnConsentFormDismissed`
+
+Raised after the user has dismissed the consent form.
+
+#### OnConsentFormError
+`event EventHandler<IConsentError> OnConsentFormError`
+
+Raised when we fail to show the consent form. `IConsentError` will contain error details.
