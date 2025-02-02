@@ -1,4 +1,4 @@
-Interstitial ads are displayed using the `IRewardedAdService` service. The service is registered by the plugin and can be either injected or retrieved from the service provider as follows:
+Rewarded ads are displayed using the `IRewardedAdService` service. The service is registered by the plugin and can be either injected or retrieved from the service provider as follows:
 
 ```
 var rewardedAdService = IPlatformApplication.Current.Services.GetService<IRewardedAdService>();
