@@ -12,3 +12,13 @@ Consent check can also be managed using `AdConfig.DisableConsentCheck`.
 
 The plugin provides a bootstrapper method which allows to test your app's behavior as though the device were located in various regions, such as the EEA or UK. Note that debug settings only work on test devices.
 
+```
+builder
+    .UseAdMob()
+    .UseConsentDebugSettings(...)
+```
+
+`UseConsentDebugSettings` takes in a `ConsentDebugSettings` object, with the following properties:
+- `Geography` - you can set this to `Disabled` / `Eea` / `RegulatedUsState` / `Other`.
+- `TestDeviceHashedIds` - when testing on an actual device, you will need to register it as a test device. Alternatively, you can use `AddTestDeviceHashedId(...)`.
+- `Reset` - when set to `true`, the consent information will be reset on each application start.
