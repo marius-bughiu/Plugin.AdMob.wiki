@@ -26,7 +26,10 @@ You need to update your app's manifest (`Platforms/Android/AndroidManifest.xml`)
   <uses-permission android:name="android.permission.INTERNET" />
 </manifest>
 ```
+
 For more details you can check the official docs: https://developers.google.com/admob/android/quick-start
+
+For a fully working example, check out the [samples folder](https://github.com/marius-bughiu/Plugin.AdMob/tree/main/samples).
 
 ## iOS setup
 
@@ -73,3 +76,5 @@ public class AppDelegate : MauiUIApplicationDelegate
     </ItemGroup>
 </Target>
 ```
+
+For a fully working example, check out the [samples folder](https://github.com/marius-bughiu/Plugin.AdMob/tree/main/samples).
