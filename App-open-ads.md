@@ -27,19 +27,8 @@ public interface IAppOpenAdService
 | --- | --- |
 | `OnAdLoaded` | Raised when an ad is loaded, after calling PrepareAd. You can now call ShowAd to present the ad to the user. Note: This is not a catch-all event handler. When using CreateAd, you should register to the ad loaded event handler of the IInterstitialAd returned by the method. |
 
-### Methods
-
-#### PrepareAd
-`void PrepareAd(string adUnitId = null)`
-
-Preloads an app open ad using the provided `adUnitId`. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultAppOpenAdUnitId`.
-
-#### ShowAd
-`void ShowAd()`
-
-Displays the app openad which was prepared when `PrepareAd` was called. If no ad was prepared, nothing will be shown.
-
-#### CreateAd
-`IAppOpenAd CreateAd(string adUnitId = null)`
-
-Creates an app open ad instance which you can use to preload and show later on. This enables you to preload multiple app open ads at the same time, using different ad unit IDs. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultAppOpenAdUnitId`.
+| Method | Description |
+| --- | --- |
+| `PrepareAd` | Preloads an app open ad using the provided `adUnitId`. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultAppOpenAdUnitId`. |
+| `ShowAd` | Displays the app openad which was prepared when `PrepareAd` was called. If no ad was prepared, nothing will be shown. |
+| `CreateAd` | Creates an app open ad instance which you can use to preload and show later on. This enables you to preload multiple app open ads at the same time, using different ad unit IDs. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultAppOpenAdUnitId`. |
