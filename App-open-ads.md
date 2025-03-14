@@ -30,5 +30,5 @@ public interface IAppOpenAdService
 | Method | Description |
 | --- | --- |
 | `PrepareAd` | Preloads an app open ad using the provided `adUnitId`. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultAppOpenAdUnitId`. |
-| `ShowAd` | Displays the app openad which was prepared when `PrepareAd` was called. If no ad was prepared, nothing will be shown. |
+| `ShowAd` | Displays the app open ad which was prepared when `PrepareAd` was called. If no ad was prepared, nothing will be shown. |
 | `CreateAd` | Creates an app open ad instance which you can use to preload and show later on. This enables you to preload multiple app open ads at the same time, using different ad unit IDs. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultAppOpenAdUnitId`. |
