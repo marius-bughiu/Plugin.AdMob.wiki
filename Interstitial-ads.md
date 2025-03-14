@@ -11,27 +11,29 @@ Once you grab hold of the service instance, the next step is to preload the inte
 ```
 public interface IInterstitialAdService
 {
+    
+    bool IsAdLoaded { get; }
+
     IInterstitialAd CreateAd(string adUnitId = null);
 
     void PrepareAd(string adUnitId = null);
 
     void ShowAd();
+
+    event EventHandler OnAdLoaded;
 }
 ```
 
-### Methods
+| Property | Description |
+| --- | --- |
+| `IsAdLoaded` | True when an ad is ready to be presented to the user. |
 
-#### PrepareAd
-`void PrepareAd(string adUnitId = null)`
+| Events | Description |
+| --- | --- |
+| `OnAdLoaded` | Raised when an ad is loaded, after calling PrepareAd. You can now call ShowAd to present the ad to the user. Note: This is not a catch-all event handler. When using CreateAd, you should register to the ad loaded event handler of the IInterstitialAd returned by the method. |
 
-Preloads an intersitial ad using the provided `adUnitId`. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultInterstitialAdUnitId`.
-
-#### ShowAd
-`void ShowAd()`
-
-Displays the interstitial ad which was prepared when `PrepareAd` was called. If no ad was prepared, nothing will be shown.
-
-#### CreateAd
-`IInterstitialAd CreateAd(string adUnitId = null)`
-
-Creates an interstitial ad instance which you can use to preload and show later on. This enables you to preload multiple interstitial ads at the same time, using different ad unit IDs. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultInterstitialAdUnitId`.
+| Method | Description |
+| --- | --- |
+| `PrepareAd` | Preloads an intersitial ad using the provided `adUnitId`. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultInterstitialAdUnitId`. |
+| `ShowAd` | Displays the interstitial ad which was prepared when `PrepareAd` was called. If no ad was prepared, nothing will be shown. |
+| `CreateAd` | Creates an interstitial ad instance which you can use to preload and show later on. This enables you to preload multiple interstitial ads at the same time, using different ad unit IDs. If no `adUnitId` is provided, it will use configured default -  `AdConfig.DefaultInterstitialAdUnitId`. |
