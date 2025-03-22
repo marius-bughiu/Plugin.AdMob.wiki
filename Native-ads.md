@@ -27,7 +27,7 @@ and then place the ad view in your page, making sure to specify an `AdContent` w
 
 ### Advanced usage
 
-For more advanced scenarios, you can prepare as many `INativeAd` instances as needed and display them using the same `NativeAdView`:
+For more advanced scenarios, you can prepare as many `INativeAd` instances as needed and display them using the `NativeAdView`:
 
 ```
 var nativeAd = _nativeAdService.CreateAd("ca-app-pub-xxxxxxxxxxxxxxxx/xxxxxxxxxx");
