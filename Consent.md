@@ -1,5 +1,8 @@
 Starting with version `1.3.0` of the plugin, consent is handled automatically using Google's User Messaging Platform (UMP). IF REQUIRED, users will be prompted with the consent form on application startup, and ad requests will only be made once consent has been obtained.
 
+> [!NOTE]
+> For consent to work, you need to configure all the dialogs in AdMob’s *Privacy & messaging* section.
+
 ## Opting out
 
 The `UseAdMob` method allows you to opt out of automatic consent handling in one of two ways:
