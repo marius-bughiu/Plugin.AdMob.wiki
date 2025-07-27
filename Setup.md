@@ -35,11 +35,13 @@ For a fully working example, check out the [samples folder](https://github.com/m
 
 1. Modify your `Platforms/iOS/Info.plist` by adding your `GADApplicationIdentifier` and `SKAdNetworkItems` as described here: https://developers.google.com/admob/ios/quick-start
 
-2. Add `GADIsAdManagerApp` to your `Platforms/iOS/Info.plist`:
+2. Add `GADIsAdManagerApp` and `NSUserTrackingUsageDescription` (see [ATT](https://developer.apple.com/documentation/apptrackingtransparency)) to your `Platforms/iOS/Info.plist`:
 
 ```
 <key>GADIsAdManagerApp</key>
 <true/>
+<key>NSUserTrackingUsageDescription</key>
+<string>This identifier will be used to deliver personalized ads to you.</string>
 ```
 
 3. Go to your `Platforms/iOS/AppDelegate.cs` and make a call to `Google.MobileAds.MobileAds.SharedInstance.Start(completionHandler: null)`. Your `AppDelegate` should look similar to this:
