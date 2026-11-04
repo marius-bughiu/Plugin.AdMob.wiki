@@ -7,5 +7,6 @@
 1. [Rewarded interstitial ads](Rewarded-interstitial-ads)
 1. [Native ads](Native-ads)
 1. [App open ads](App-open-ads)
+1. [Upgrading](Upgrading)
 1. [Troubleshooting](Troubleshooting)
 1. [Samples](Samples)
